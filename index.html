@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sarali Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div><p class="eyebrow">AGENTIC CARNATIC WORKBENCH</p><h1>Sarali Lab</h1><p class="subtitle">Generate, validate, and hear foundational exercises.</p></div>
+      <div class="status"><span></span> Local workflow ready</div>
+    </header>
+    <section class="controls card">
+      <label>Raga<select id="raga"><option>Mayamalavagowla</option><option>Mohanam</option></select></label>
+      <label>Speed<select id="speed"><option value="1">First speed</option><option value="2">Second speed</option><option value="3">Third speed</option></select></label>
+      <label>Tala<input value="Adi · Chatusra nadai" disabled></label>
+      <button id="generate">Generate seven patterns</button>
+    </section>
+    <section class="hero card"><div><p class="eyebrow">CURRENT SPECIFICATION</p><h2 id="spec">Mayamalavagowla</h2><p id="scale"></p></div><div class="meter"><strong>7</strong><span>lesson patterns</span></div></section>
+    <section><div class="section-title"><h2>Candidate exercises</h2><span id="count">0 validated</span></div><div id="patterns" class="patterns"></div></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
